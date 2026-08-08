@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+statsmodels
+scipy
+jupyter
+ipykernel
+requests
+adjustText
+wbgapi
+openpyxl
